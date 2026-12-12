@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-12",
   "dynamic": {
     "youtubeSubscribers": 414,
     "youtubeViews": 13418,
@@ -8,13 +8,13 @@
     "githubPublicRepositories": 34,
     "githubStars": 5,
     "githubFollowers": 0,
-    "studxUsers": null
+    "studxUsers": 35
   },
   "curated": {
-    "productsBuilt": 7,
+    "productsBuilt": 8,
     "publishedApps": 6,
     "majorVentures": 4,
-    "gamesShipped": 2
+    "gamesShipped": 3
   },
   "sources": {
     "youtube": "YouTube Data API via GitHub Actions secret",
